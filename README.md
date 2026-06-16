@@ -110,7 +110,8 @@ Business Insights
 
 ## Dashboard Preview
 
-(Add dashboard screenshot here)
+<img width="1378" height="742" alt="Screenshot 2026-06-16 180646" src="https://github.com/user-attachments/assets/276cb90a-defd-448e-9375-a003cc4f96af" />
+
 
 ---
 
